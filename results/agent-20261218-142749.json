@@ -1,0 +1,40 @@
+[
+ {
+  "policy": "static",
+  "jain_raw": 0.999,
+  "jain_weighted": 0.784,
+  "decision_ms_median": 0.0,
+  "user1_time_s": 61.1,
+  "deadline_s": 45.0,
+  "deadline_met": false,
+  "user2_avg_mbps": 10.14,
+  "decisions": 1,
+  "simulated": false,
+  "log": [
+   {
+    "t": 1.1,
+    "status": {
+     "elapsed_s": 1.1,
+     "deadline_s": 45.0,
+     "time_left_s": 43.9,
+     "link_capacity_mbps": 20.0,
+     "user1": {
+      "remaining_MB": 71.29,
+      "measured_mbps": 9.55,
+      "assigned_mbps": 9.5
+     },
+     "user2": {
+      "measured_mbps": 10.5,
+      "assigned_mbps": 9.5
+     }
+    },
+    "set": [
+     9.5,
+     9.5
+    ],
+    "reason": "equal shares",
+    "decision_ms": 0.0
+   }
+  ]
+ }
+]

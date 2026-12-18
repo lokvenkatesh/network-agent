@@ -1,0 +1,400 @@
+[
+ {
+  "policy": "rule",
+  "jain_raw": 0.76,
+  "jain_weighted": 0.993,
+  "decision_ms_median": 0.0,
+  "user1_time_s": 37.5,
+  "deadline_s": 45.0,
+  "deadline_met": true,
+  "user2_avg_mbps": 4.33,
+  "decisions": 16,
+  "simulated": false,
+  "log": [
+   {
+    "t": 1.2,
+    "status": {
+     "elapsed_s": 1.2,
+     "deadline_s": 45.0,
+     "time_left_s": 43.8,
+     "link_capacity_mbps": 20.0,
+     "user1": {
+      "remaining_MB": 70.75,
+      "measured_mbps": 10.41,
+      "assigned_mbps": 9.5
+     },
+     "user2": {
+      "measured_mbps": 9.68,
+      "assigned_mbps": 9.5
+     }
+    },
+    "set": [
+     16.5,
+     2.5
+    ],
+    "reason": "user1 needs 16.5 Mb/s to finish early",
+    "decision_ms": 0.0
+   },
+   {
+    "t": 3.7,
+    "status": {
+     "elapsed_s": 3.7,
+     "deadline_s": 45.0,
+     "time_left_s": 41.3,
+     "link_capacity_mbps": 20.0,
+     "user1": {
+      "remaining_MB": 66.12,
+      "measured_mbps": 16.53,
+      "assigned_mbps": 16.5
+     },
+     "user2": {
+      "measured_mbps": 2.7,
+      "assigned_mbps": 2.5
+     }
+    },
+    "set": [
+     16.53,
+     2.47
+    ],
+    "reason": "user1 needs 16.5 Mb/s to finish early",
+    "decision_ms": 0.0
+   },
+   {
+    "t": 6.1,
+    "status": {
+     "elapsed_s": 6.1,
+     "deadline_s": 45.0,
+     "time_left_s": 38.9,
+     "link_capacity_mbps": 20.0,
+     "user1": {
+      "remaining_MB": 61.24,
+      "measured_mbps": 17.14,
+      "assigned_mbps": 16.53
+     },
+     "user2": {
+      "measured_mbps": 2.85,
+      "assigned_mbps": 2.47
+     }
+    },
+    "set": [
+     16.46,
+     2.54
+    ],
+    "reason": "user1 needs 16.5 Mb/s to finish early",
+    "decision_ms": 0.0
+   },
+   {
+    "t": 8.5,
+    "status": {
+     "elapsed_s": 8.5,
+     "deadline_s": 45.0,
+     "time_left_s": 36.5,
+     "link_capacity_mbps": 20.0,
+     "user1": {
+      "remaining_MB": 56.42,
+      "measured_mbps": 17.18,
+      "assigned_mbps": 16.46
+     },
+     "user2": {
+      "measured_mbps": 2.95,
+      "assigned_mbps": 2.54
+     }
+    },
+    "set": [
+     16.39,
+     2.61
+    ],
+    "reason": "user1 needs 16.4 Mb/s to finish early",
+    "decision_ms": 0.0
+   },
+   {
+    "t": 10.8,
+    "status": {
+     "elapsed_s": 10.8,
+     "deadline_s": 45.0,
+     "time_left_s": 34.2,
+     "link_capacity_mbps": 20.0,
+     "user1": {
+      "remaining_MB": 51.72,
+      "measured_mbps": 17.16,
+      "assigned_mbps": 16.39
+     },
+     "user2": {
+      "measured_mbps": 2.93,
+      "assigned_mbps": 2.61
+     }
+    },
+    "set": [
+     16.28,
+     2.72
+    ],
+    "reason": "user1 needs 16.3 Mb/s to finish early",
+    "decision_ms": 0.0
+   },
+   {
+    "t": 13.2,
+    "status": {
+     "elapsed_s": 13.2,
+     "deadline_s": 45.0,
+     "time_left_s": 31.8,
+     "link_capacity_mbps": 20.0,
+     "user1": {
+      "remaining_MB": 47.1,
+      "measured_mbps": 17.06,
+      "assigned_mbps": 16.28
+     },
+     "user2": {
+      "measured_mbps": 2.96,
+      "assigned_mbps": 2.72
+     }
+    },
+    "set": [
+     16.25,
+     2.75
+    ],
+    "reason": "user1 needs 16.2 Mb/s to finish early",
+    "decision_ms": 0.0
+   },
+   {
+    "t": 15.5,
+    "status": {
+     "elapsed_s": 15.5,
+     "deadline_s": 45.0,
+     "time_left_s": 29.5,
+     "link_capacity_mbps": 20.0,
+     "user1": {
+      "remaining_MB": 42.5,
+      "measured_mbps": 17.08,
+      "assigned_mbps": 16.25
+     },
+     "user2": {
+      "measured_mbps": 2.86,
+      "assigned_mbps": 2.75
+     }
+    },
+    "set": [
+     16.14,
+     2.86
+    ],
+    "reason": "user1 needs 16.1 Mb/s to finish early",
+    "decision_ms": 0.0
+   },
+   {
+    "t": 17.8,
+    "status": {
+     "elapsed_s": 17.8,
+     "deadline_s": 45.0,
+     "time_left_s": 27.2,
+     "link_capacity_mbps": 20.0,
+     "user1": {
+      "remaining_MB": 37.92,
+      "measured_mbps": 16.79,
+      "assigned_mbps": 16.14
+     },
+     "user2": {
+      "measured_mbps": 3.35,
+      "assigned_mbps": 2.86
+     }
+    },
+    "set": [
+     16.02,
+     2.98
+    ],
+    "reason": "user1 needs 16.0 Mb/s to finish early",
+    "decision_ms": 0.0
+   },
+   {
+    "t": 20.2,
+    "status": {
+     "elapsed_s": 20.2,
+     "deadline_s": 45.0,
+     "time_left_s": 24.8,
+     "link_capacity_mbps": 20.0,
+     "user1": {
+      "remaining_MB": 33.31,
+      "measured_mbps": 16.54,
+      "assigned_mbps": 16.02
+     },
+     "user2": {
+      "measured_mbps": 3.25,
+      "assigned_mbps": 2.98
+     }
+    },
+    "set": [
+     15.94,
+     3.06
+    ],
+    "reason": "user1 needs 15.9 Mb/s to finish early",
+    "decision_ms": 0.0
+   },
+   {
+    "t": 22.5,
+    "status": {
+     "elapsed_s": 22.5,
+     "deadline_s": 45.0,
+     "time_left_s": 22.5,
+     "link_capacity_mbps": 20.0,
+     "user1": {
+      "remaining_MB": 28.77,
+      "measured_mbps": 16.3,
+      "assigned_mbps": 15.94
+     },
+     "user2": {
+      "measured_mbps": 3.21,
+      "assigned_mbps": 3.06
+     }
+    },
+    "set": [
+     15.78,
+     3.22
+    ],
+    "reason": "user1 needs 15.8 Mb/s to finish early",
+    "decision_ms": 0.0
+   },
+   {
+    "t": 24.8,
+    "status": {
+     "elapsed_s": 24.8,
+     "deadline_s": 45.0,
+     "time_left_s": 20.2,
+     "link_capacity_mbps": 20.0,
+     "user1": {
+      "remaining_MB": 24.32,
+      "measured_mbps": 16.63,
+      "assigned_mbps": 15.78
+     },
+     "user2": {
+      "measured_mbps": 3.52,
+      "assigned_mbps": 3.22
+     }
+    },
+    "set": [
+     15.62,
+     3.38
+    ],
+    "reason": "user1 needs 15.6 Mb/s to finish early",
+    "decision_ms": 0.0
+   },
+   {
+    "t": 27.1,
+    "status": {
+     "elapsed_s": 27.1,
+     "deadline_s": 45.0,
+     "time_left_s": 17.9,
+     "link_capacity_mbps": 20.0,
+     "user1": {
+      "remaining_MB": 19.95,
+      "measured_mbps": 16.24,
+      "assigned_mbps": 15.62
+     },
+     "user2": {
+      "measured_mbps": 3.97,
+      "assigned_mbps": 3.38
+     }
+    },
+    "set": [
+     15.46,
+     3.54
+    ],
+    "reason": "user1 needs 15.5 Mb/s to finish early",
+    "decision_ms": 0.0
+   },
+   {
+    "t": 29.3,
+    "status": {
+     "elapsed_s": 29.3,
+     "deadline_s": 45.0,
+     "time_left_s": 15.7,
+     "link_capacity_mbps": 20.0,
+     "user1": {
+      "remaining_MB": 15.63,
+      "measured_mbps": 16.16,
+      "assigned_mbps": 15.46
+     },
+     "user2": {
+      "measured_mbps": 4.03,
+      "assigned_mbps": 3.54
+     }
+    },
+    "set": [
+     15.09,
+     3.91
+    ],
+    "reason": "user1 needs 15.1 Mb/s to finish early",
+    "decision_ms": 0.0
+   },
+   {
+    "t": 31.6,
+    "status": {
+     "elapsed_s": 31.6,
+     "deadline_s": 45.0,
+     "time_left_s": 13.4,
+     "link_capacity_mbps": 20.0,
+     "user1": {
+      "remaining_MB": 11.42,
+      "measured_mbps": 15.85,
+      "assigned_mbps": 15.09
+     },
+     "user2": {
+      "measured_mbps": 4.13,
+      "assigned_mbps": 3.91
+     }
+    },
+    "set": [
+     14.84,
+     4.16
+    ],
+    "reason": "user1 needs 14.8 Mb/s to finish early",
+    "decision_ms": 0.0
+   },
+   {
+    "t": 33.9,
+    "status": {
+     "elapsed_s": 33.9,
+     "deadline_s": 45.0,
+     "time_left_s": 11.1,
+     "link_capacity_mbps": 20.0,
+     "user1": {
+      "remaining_MB": 7.33,
+      "measured_mbps": 15.47,
+      "assigned_mbps": 14.84
+     },
+     "user2": {
+      "measured_mbps": 4.56,
+      "assigned_mbps": 4.16
+     }
+    },
+    "set": [
+     14.56,
+     4.44
+    ],
+    "reason": "user1 needs 14.6 Mb/s to finish early",
+    "decision_ms": 0.0
+   },
+   {
+    "t": 36.1,
+    "status": {
+     "elapsed_s": 36.1,
+     "deadline_s": 45.0,
+     "time_left_s": 8.9,
+     "link_capacity_mbps": 20.0,
+     "user1": {
+      "remaining_MB": 3.17,
+      "measured_mbps": 15.61,
+      "assigned_mbps": 14.56
+     },
+     "user2": {
+      "measured_mbps": 5.03,
+      "assigned_mbps": 4.44
+     }
+    },
+    "set": [
+     12.74,
+     6.26
+    ],
+    "reason": "user1 needs 12.7 Mb/s to finish early",
+    "decision_ms": 0.0
+   }
+  ]
+ }
+]

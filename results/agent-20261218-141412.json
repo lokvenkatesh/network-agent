@@ -1,0 +1,208 @@
+[
+ {
+  "policy": "langgraph",
+  "jain_raw": 0.897,
+  "jain_weighted": 0.963,
+  "decision_ms_median": 3205.7,
+  "user1_time_s": 41.7,
+  "deadline_s": 45.0,
+  "deadline_met": true,
+  "user2_avg_mbps": 6.87,
+  "decisions": 8,
+  "simulated": false,
+  "log": [
+   {
+    "t": 1.1,
+    "status": {
+     "elapsed_s": 1.1,
+     "deadline_s": 45.0,
+     "time_left_s": 43.9,
+     "link_capacity_mbps": 20.0,
+     "user1": {
+      "remaining_MB": 69.66,
+      "measured_mbps": 18.06,
+      "assigned_mbps": 9.5
+     },
+     "user2": {
+      "measured_mbps": 17.63,
+      "assigned_mbps": 9.5
+     }
+    },
+    "set": [
+     15.5,
+     3.5
+    ],
+    "reason": "User1 needs ~12.7 Mb/s measured (~13.4 assigned); 15.5 gives a safe margin, and the rest goes to user2.",
+    "decision_ms": 3532.2
+   },
+   {
+    "t": 7.9,
+    "status": {
+     "elapsed_s": 7.9,
+     "deadline_s": 45.0,
+     "time_left_s": 37.1,
+     "link_capacity_mbps": 20.0,
+     "user1": {
+      "remaining_MB": 61.97,
+      "measured_mbps": 9.73,
+      "assigned_mbps": 15.5
+     },
+     "user2": {
+      "measured_mbps": 7.67,
+      "assigned_mbps": 3.5
+     }
+    },
+    "set": [
+     16.0,
+     3.0
+    ],
+    "reason": "User1 needs ~13.4 Mb/s measured (~14.1 assigned); 16 assigned gives ~15.2 effective, a safe margin, rest to user2.",
+    "decision_ms": 2620.8
+   },
+   {
+    "t": 13.2,
+    "status": {
+     "elapsed_s": 13.2,
+     "deadline_s": 45.0,
+     "time_left_s": 31.8,
+     "link_capacity_mbps": 20.0,
+     "user1": {
+      "remaining_MB": 51.83,
+      "measured_mbps": 16.84,
+      "assigned_mbps": 16.0
+     },
+     "user2": {
+      "measured_mbps": 3.2,
+      "assigned_mbps": 3.0
+     }
+    },
+    "set": [
+     15.5,
+     3.5
+    ],
+    "reason": "User1 needs ~13.04 Mb/s measured (~13.7 assigned); 15.5 assigned gives ~13% margin, rest to user2.",
+    "decision_ms": 2917.3
+   },
+   {
+    "t": 19.2,
+    "status": {
+     "elapsed_s": 19.2,
+     "deadline_s": 45.0,
+     "time_left_s": 25.8,
+     "link_capacity_mbps": 20.0,
+     "user1": {
+      "remaining_MB": 40.45,
+      "measured_mbps": 15.32,
+      "assigned_mbps": 15.5
+     },
+     "user2": {
+      "measured_mbps": 4.0,
+      "assigned_mbps": 3.5
+     }
+    },
+    "set": [
+     15.0,
+     4.0
+    ],
+    "reason": "User1 needs ~12.5 Mb/s measured (~13.2 assigned); 15 assigned gives ~10% margin, rest to user2.",
+    "decision_ms": 2833.4
+   },
+   {
+    "t": 25.0,
+    "status": {
+     "elapsed_s": 25.0,
+     "deadline_s": 45.0,
+     "time_left_s": 20.0,
+     "link_capacity_mbps": 20.0,
+     "user1": {
+      "remaining_MB": 29.67,
+      "measured_mbps": 15.31,
+      "assigned_mbps": 15.0
+     },
+     "user2": {
+      "measured_mbps": 4.34,
+      "assigned_mbps": 4.0
+     }
+    },
+    "set": [
+     14.0,
+     5.0
+    ],
+    "reason": "User1 needs ~11.9 Mb/s measured (~12.5 assigned) to finish 237 Mb in 20 s; 14 assigned gives ~10% margin, rest to user2.",
+    "decision_ms": 2499.7
+   },
+   {
+    "t": 30.5,
+    "status": {
+     "elapsed_s": 30.5,
+     "deadline_s": 45.0,
+     "time_left_s": 14.5,
+     "link_capacity_mbps": 20.0,
+     "user1": {
+      "remaining_MB": 19.52,
+      "measured_mbps": 16.84,
+      "assigned_mbps": 14.0
+     },
+     "user2": {
+      "measured_mbps": 5.82,
+      "assigned_mbps": 5.0
+     }
+    },
+    "set": [
+     14.0,
+     5.0
+    ],
+    "reason": "User1 needs ~11.3 Mb/s assigned to finish; 14 Mb/s gives about 20% time margin, and the remaining 5 goes to user2.",
+    "decision_ms": 3747.4
+   },
+   {
+    "t": 35.8,
+    "status": {
+     "elapsed_s": 35.8,
+     "deadline_s": 45.0,
+     "time_left_s": 9.2,
+     "link_capacity_mbps": 20.0,
+     "user1": {
+      "remaining_MB": 10.74,
+      "measured_mbps": 14.07,
+      "assigned_mbps": 14.0
+     },
+     "user2": {
+      "measured_mbps": 5.24,
+      "assigned_mbps": 5.0
+     }
+    },
+    "set": [
+     13.0,
+     6.0
+    ],
+    "reason": "User1 needs about 9.3 Mb/s measured (about 9.8 assigned) to finish 85.9 Mb in 9.2 s. 13 assigned gives about 12.35 measured, finishing in about 7 s with a margin of about 2 s. The rest goes to user2.",
+    "decision_ms": 3759.7
+   },
+   {
+    "t": 41.0,
+    "status": {
+     "elapsed_s": 41.0,
+     "deadline_s": 45.0,
+     "time_left_s": 4.0,
+     "link_capacity_mbps": 20.0,
+     "user1": {
+      "remaining_MB": 2.17,
+      "measured_mbps": 14.67,
+      "assigned_mbps": 13.0
+     },
+     "user2": {
+      "measured_mbps": 5.76,
+      "assigned_mbps": 6.0
+     }
+    },
+    "set": [
+     8.0,
+     11.0
+    ],
+    "reason": "Remaining 17.4 Mb in 4 s needs ~4.6 Mb/s assigned after overhead; 8 Mb/s gives a large safety margin and the rest goes to user2.",
+    "decision_ms": 3205.7
+   }
+  ]
+ }
+]
